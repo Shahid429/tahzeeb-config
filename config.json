@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "password": "superSecret123",
+  "password": "12345",
   "announcement": "New update available! Check out version 1.1.",
   "alert": "Your API keys are expiring soon.",
   "message": "Password has been updated, please enter the new password to continue."
